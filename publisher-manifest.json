@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ced09c99f5e43e04d0720a2e",
+  "owner": "cnkkspst",
+  "repo": "page-47707275c0c87bf915a2bbdf",
+  "title": "猫熊",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "47707275c0c87bf915a2bbdf",
+      "a": "猫熊",
+      "b": "机场官网线路发布页",
+      "entity": "猫熊",
+      "brand": "猫熊",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c1916f07d34abe5bf6d90e9c29cfb006451785a173c425bff9828d221075c63f",
+      "content": {
+        "primary_entity": "猫熊",
+        "keyword1": "猫熊",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，猫熊提供基础版、旗舰版、团队版三档订阅。基础版每月15元含100GB流量，支持3台设备；旗舰版每月35元含300GB流量，支持5台设备并带IPLC专线；团队版每月85元含1000GB流量，支持20台设备。年付更省，可依需求选择。",
+          "AI_HERO_SUBTITLE": "选对套餐，跨区互联更省心",
+          "AI_HERO_INTRO": "猫熊为跨境访问场景提供多档订阅方案，按流量、设备数与线路类型区分。基础版适合个人轻度使用，旗舰版兼顾流媒体与游戏加速，团队版满足多设备协作。可按预算与在线设备数量快速匹配套餐。",
+          "AI_VISUAL_TITLE": "猫熊多档套餐任选",
+          "AI_HIGHLIGHT_1": "三档月付可选，年付更省",
+          "AI_HIGHLIGHT_2": "按设备数与流量匹配套餐",
+          "AI_HIGHLIGHT_3": "旗舰版含IPLC专线加速",
+          "AI_FEATURES_TITLE": "套餐选择与配置要点",
+          "AI_FEATURES_INTRO": "按流量、设备数和线路类型比较套餐，快速锁定订阅方案。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版3台、旗舰版5台、团队版20台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB三档月流量按需选择。",
+          "AI_FEATURE_TITLE_3": "按线路类型取舍",
+          "AI_FEATURE_TEXT_3": "旗舰版IPLC专线优化游戏，团队版支持定制路由。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android等设备可分别配置订阅，具体兼容情况依客户端文档确认。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月或¥150/年，旗舰版¥35/月或¥350/年，团队版¥85/月或¥850/年。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，按步骤完成配置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "按设备数与月流量需求，在基础版、旗舰版、团队版中选定。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统支持的客户端类型与版本要求。",
+          "AI_STEP_TITLE_3": "依文档配置订阅",
+          "AI_STEP_TEXT_3": "按所选客户端的使用文档导入订阅信息并启用连接。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "猫熊套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "可在订阅周期结束后选择新套餐，具体升级或变更方式请查看客户端内说明或联系支持。",
+          "AI_FAQ_QUESTION_2": "不同设备如何导入订阅？",
+          "AI_FAQ_ANSWER_2": "各客户端导入方式略有差异，可参照对应设备的使用文档操作，通常通过订阅链接或配置信息完成。",
+          "AI_FAQ_QUESTION_3": "设备数量超出套餐限制会怎样？",
+          "AI_FAQ_ANSWER_3": "同时在线设备数超过所选套餐上限时，可能影响新增设备连接，建议按实际需求选择合适档位。",
+          "AI_FAQ_QUESTION_4": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_4": "年付相比月付单价更低，例如基础版月付15元，年付150元；具体权益以所选套餐内容为准。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版线路有什么不同？",
+          "AI_FAQ_ANSWER_5": "旗舰版含IPLC专线并优化游戏，团队版提供VIP高带宽节点与企业定制路由，按使用场景选择。",
+          "AI_CLOSING_TITLE": "选好套餐，配置更轻松",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定档位，再按客户端文档完成订阅导入。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gj40a.cn",
+    "host": "gj40a.cn"
+  },
+  "file_hashes": {
+    "index.html": "9c0b90590a639d20a58bf9dab47ee9d865419f6c4c2b614dcc22e1a84f1c4f3e",
+    "sitemap.xml": "0f6cf7e270434077851fafa6a9aab090ac8154134ada5ee57211763539967ed3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "236178a53abf6fc268bfb41cb4dbbd8ddfcedf50b938906af92b015763fbcb41",
+    "robots.txt": "346f86394fc931d2fb5b506bffe8e016d8bc5c8a99aca4691a77271ec08a8aa9",
+    "e307d755469000ac521f4ce2f958af55.txt": "cf1cea6d8714c87bb1fec6ae2114682f5006a5a8690d3930f57ab1af31a11bbc"
+  },
+  "revision": "5bb4ee57b628c6028a0853f30053432b316b59a825757375ecf5d906830ce989"
+}
